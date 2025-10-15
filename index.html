@@ -142,6 +142,7 @@
 
     document.addEventListener("keydown", jump);
     document.addEventListener("click", jump); // mobile support
+    document.addEventListener("touchstart", jump);
 
     function jump() {
       if (gameActive && !horse.classList.contains("jump")) {
